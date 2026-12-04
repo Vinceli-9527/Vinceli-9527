@@ -46,4 +46,7 @@ jobs:
             exit 0
           fi
           git commit -m "chore(snake): 更新贡献贪吃蛇 [skip ci]"
+          # 并发/手动推送可能让远端领先，先变基再推，避免 non-fast-forward 失败
+          git fetch origin
+          git rebase origin/${{ github.ref_name }} || git rebase --abort || true
           git push
