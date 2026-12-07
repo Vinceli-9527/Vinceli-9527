@@ -27,7 +27,7 @@
 - [我给我的桌宠换了一副自己的嗓子](https://blog.vincenas.click/2026/11/25/dsh-pet-own-voice/) — 零样本克隆、声音设计与「活过重启」的三个坑
 - [把 NAS 变成只属于自己的服务入口](https://blog.vincenas.click/2026/11/24/nas-service-entry/) — Docker 编排、反向代理、内网 DNS 与证书续期
 - [用 Go 从零实现 POW 与 PBFT 两套共识](https://blog.vincenas.click/2026/11/19/go-pow-pbft/) — 骨架不动，只换共识层
-- [在 8G 显存上跑通本地语音合成](https://blog.vincenas.click/2026/11/14/local-tts-8g/) — 显存、速度、音质的三角取舍
+- [第一次做 Blender 3D 建模，结果···](https://blog.vincenas.click/2026/12/05/inksight-macintosh-shell/) — 同一套 blenderMCP 换两个平台，从 80% 到满意
 
 ---
 
